@@ -29,8 +29,8 @@ public class Api {
    * @param name the name
    * @return the greeting
    */
-  public String greet(String name) {
-    return name;
+  public String greet(int name) {
+    return "" + name;
   }
 
   /**
@@ -38,19 +38,19 @@ public class Api {
    *
    * @param a first
    * @param b second
+   * @param c third
    * @return the sum
    */
-  public int add(int a, int b) {
-    return a + b;
+  public int add(int a, int b, int c) {
+    return a + b + c;
   }
 
   /**
    * Method that loses a parameter.
    *
    * @param a first
-   * @param b second
    */
-  public void drop(int a, int b) {}
+  public void drop(int a) {}
 
   /**
    * Method whose return type changes.
@@ -58,7 +58,7 @@ public class Api {
    * @param a the input
    * @return the output
    */
-  public int widen(int a) {
+  public long widen(int a) {
     return a;
   }
 
@@ -67,7 +67,7 @@ public class Api {
    *
    * @param a the input
    */
-  public void oldName(int a) {}
+  public void newName(int a) {}
 
   /** Method that is removed. */
   public void removeMe() {}
@@ -83,8 +83,12 @@ public class Api {
 
   /** Nested class that stays. */
   public static class Nested {
-    /** Creates it. */
-    public Nested() {}
+    /**
+     * Creates it.
+     *
+     * @param size the size
+     */
+    public Nested(int size) {}
 
     /** Nested method that is removed. */
     public void gone() {}
@@ -128,7 +132,7 @@ public class Api {
    * @param x the x
    * @param y the y
    */
-  public record Point(int x, int y) {}
+  public record Point(int x, long y) {}
 
   /** Base class. */
   public static class Base {
