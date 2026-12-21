@@ -8,10 +8,10 @@ public class Gen {
   public Gen() {}
 
   /** Method that becomes protected. */
-  public void vis1() {}
+  protected void vis1() {}
 
   /** Nested class that becomes package-private. */
-  public static class VisNested {
+  static class VisNested {
     /** Creates it. */
     public VisNested() {}
   }
@@ -19,24 +19,26 @@ public class Gen {
   /** Nested class whose constructor becomes protected. */
   public static class CtorVis {
     /** Creates it. */
-    public CtorVis() {}
+    protected CtorVis() {}
   }
 
   /** Method that becomes public. */
-  protected void vis4() {}
+  public void vis4() {}
 
-  /** Class that gains a type parameter. */
-  public static class Box1 {
+  /**
+   * Class that gains a type parameter.
+   *
+   * @param <T> the t
+   */
+  public static class Box1<T> {
     /** Creates it. */
     public Box1() {}
   }
 
   /**
    * Class that loses a type parameter.
-   *
-   * @param <T> the t
    */
-  public static class Box2<T> {
+  public static class Box2 {
     /** Creates it. */
     public Box2() {}
   }
@@ -46,7 +48,7 @@ public class Gen {
    *
    * @param <T> the t
    */
-  public static class Box3<T> {
+  public static class Box3<T extends Number> {
     /** Creates it. */
     public Box3() {}
   }
@@ -56,7 +58,7 @@ public class Gen {
    *
    * @param <T> the t
    */
-  public static class Box4<T extends Number> {
+  public static class Box4<T> {
     /** Creates it. */
     public Box4() {}
   }
@@ -64,9 +66,9 @@ public class Gen {
   /**
    * Class whose type parameter is renamed.
    *
-   * @param <T> the t
+   * @param <E> the e
    */
-  public static class Box5<T> {
+  public static class Box5<E> {
     /** Creates it. */
     public Box5() {}
   }
@@ -76,7 +78,7 @@ public class Gen {
    *
    * @param <T> the t
    */
-  public static class Box6<T extends Number> {
+  public static class Box6<T extends Integer> {
     /** Creates it. */
     public Box6() {}
   }
@@ -84,10 +86,10 @@ public class Gen {
   /**
    * Class whose type parameters swap.
    *
-   * @param <K> the k
    * @param <V> the v
+   * @param <K> the k
    */
-  public static class Pair2<K extends CharSequence, V extends Number> {
+  public static class Pair2<V extends Number, K extends CharSequence> {
     /** Creates it. */
     public Pair2() {}
   }
@@ -97,7 +99,7 @@ public class Gen {
    *
    * @param a the a
    */
-  public void wild(List<? extends Number> a) {}
+  public void wild(List<Number> a) {}
 
   /**
    * Method type parameter gains a bound.
@@ -105,22 +107,21 @@ public class Gen {
    * @param <T> the t
    * @param a the a
    */
-  public <T> void mb(T a) {}
+  public <T extends Number> void mb(T a) {}
 
   /**
    * Method type parameter is removed.
    *
-   * @param <T> the t
    * @param a the a
    */
-  public <T> void mtp(T a) {}
+  public void mtp(Object a) {}
 
   /**
    * Interface whose type parameter gains a bound.
    *
    * @param <T> the t
    */
-  public interface Iface2<T> {
+  public interface Iface2<T extends Number> {
     /** Does it. */
     void doIt();
   }
