@@ -2,7 +2,7 @@ name: Generate Docs
 
 on:
   push:
-    branches: [master]
+    branches: [master, spike/base-api]
   pull_request:
 
 permissions:
@@ -60,3 +60,5 @@ jobs:
 
       - name: Check for breaking changes
         uses: mridang/action-breaking-changes@v1
+        with:
+          language: java
