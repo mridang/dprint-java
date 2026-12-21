@@ -6,16 +6,16 @@ public class Api {
   public static final int KEEP_LIMIT = 10;
 
   /** Constant whose value changes. */
-  public static final int LIMIT = 10;
+  public static final int LIMIT = 20;
 
   /** Constant that is removed. */
   public static final int OLD_LIMIT = 5;
 
   /** Field that stays. */
-  public String label;
+  public Object label;
 
   /** Field whose type changes. */
-  public int count;
+  public long count;
 
   /** Field that is removed. */
   public long stale;
@@ -76,10 +76,10 @@ public class Api {
   public static void staticRemove() {}
 
   /** Method that becomes private. */
-  public void hide() {}
+  private void hide() {}
 
-  /** Method that is untouched. */
-  public void stable() {}
+  /** Method that becomes protected. */
+  protected void stable() {}
 
   /** Nested class that stays. */
   public static class Nested {
@@ -143,27 +143,31 @@ public class Api {
   }
 
   /** Class whose parent changes. */
-  public static class Child extends Base {
+  public static class Child extends OtherBase {
     /** Creates it. */
     public Child() {}
   }
 
   /** Class that implements an interface that is later dropped. */
-  public static class Impl implements Shape {
+  public static class Impl {
     /** Creates it. */
     public Impl() {}
 
-    @Override
+    /**
+     * Area.
+     *
+     * @return the area
+     */
     public double area() {
       return 0;
     }
 
-    @Override
+    /** Draws. */
     public void draw() {}
   }
 
   /** Class whose interface list stays. */
-  public static class Plain {
+  public static final class Plain {
     /** Creates it. */
     public Plain() {}
   }
