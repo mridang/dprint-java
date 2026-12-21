@@ -105,20 +105,41 @@ public class Extra {
     int X = 1;
   }
 
-  /** Method whose throws is generic-free but parameter array dimension changes. */
+  /**
+   * Method whose parameter array dimension changes.
+   *
+   * @param a the a
+   */
   public void dim(int[] a) {}
 
-  /** Method whose return becomes a wildcard. */
+  /**
+   * Method whose return wildcard changes.
+   *
+   * @return the list
+   */
   public List<? extends Number> wc() {
     return null;
   }
 
-  /** Method whose parameter list reorders same types. */
+  /**
+   * Method that stays.
+   *
+   * @param a the a
+   * @param b the b
+   */
   public void same(int a, int b) {}
 
-  /** Static method that becomes static final-less overload. */
+  /**
+   * Static method that stays.
+   *
+   * @param a the a
+   */
   public static void st(int a) {}
 
-  /** Suppresses unused import. */
+  /**
+   * Method that stays.
+   *
+   * @throws IOException never
+   */
   public void io() throws IOException {}
 }
