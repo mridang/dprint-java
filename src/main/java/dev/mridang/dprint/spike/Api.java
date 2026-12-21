@@ -8,17 +8,11 @@ public class Api {
   /** Constant whose value changes. */
   public static final int LIMIT = 10;
 
-  /** Constant that is removed. */
-  public static final int OLD_LIMIT = 5;
-
   /** Field that stays. */
   public String label;
 
   /** Field whose type changes. */
   public int count;
-
-  /** Field that is removed. */
-  public long stale;
 
   /** Creates the fixture. */
   public Api() {}
@@ -69,12 +63,6 @@ public class Api {
    */
   public void oldName(int a) {}
 
-  /** Method that is removed. */
-  public void removeMe() {}
-
-  /** Static method that is removed. */
-  public static void staticRemove() {}
-
   /** Method that becomes private. */
   public void hide() {}
 
@@ -86,17 +74,8 @@ public class Api {
     /** Creates it. */
     public Nested() {}
 
-    /** Nested method that is removed. */
-    public void gone() {}
-
     /** Nested method that stays. */
     public void kept() {}
-  }
-
-  /** Nested class that is removed. */
-  public static class NestedGone {
-    /** Creates it. */
-    public NestedGone() {}
   }
 
   /** Nested enum. */
@@ -104,9 +83,7 @@ public class Api {
     /** Stays. */
     RED,
     /** Stays. */
-    GREEN,
-    /** Removed. */
-    BLUE
+    GREEN
   }
 
   /** Nested interface. */
@@ -117,18 +94,7 @@ public class Api {
      * @return the area
      */
     double area();
-
-    /** Method that is removed. */
-    void draw();
   }
-
-  /**
-   * Nested record.
-   *
-   * @param x the x
-   * @param y the y
-   */
-  public record Point(int x, int y) {}
 
   /** Base class. */
   public static class Base {
@@ -158,7 +124,7 @@ public class Api {
       return 0;
     }
 
-    @Override
+    /** Draws. */
     public void draw() {}
   }
 

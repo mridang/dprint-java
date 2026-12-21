@@ -5,7 +5,5 @@ public enum Kind {
   /** Stays. */
   ALPHA,
   /** Stays. */
-  BETA,
-  /** Removed. */
-  GAMMA
+  BETA
 }

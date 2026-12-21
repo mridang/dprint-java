@@ -8,7 +8,4 @@ public interface Marker {
    * @return the id
    */
   int id();
-
-  /** Removed. */
-  void reset();
 }
