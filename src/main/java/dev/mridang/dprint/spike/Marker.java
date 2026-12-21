@@ -11,4 +11,13 @@ public interface Marker {
 
   /** Removed. */
   void reset();
+
+  /**
+   * Default method that is new.
+   *
+   * @return the label
+   */
+  default String label() {
+    return "x";
+  }
 }

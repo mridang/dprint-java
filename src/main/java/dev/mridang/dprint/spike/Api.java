@@ -23,8 +23,48 @@ public class Api {
   /** Creates the fixture. */
   public Api() {}
 
+  /** Constant that is new. */
+  public static final int NEW_LIMIT = 1;
+
+  /** Field that is new. */
+  public String extraLabel;
+
   /**
-   * Method whose parameter type changes.
+   * Method that is new.
+   *
+   * @return one
+   */
+  public int extra() {
+    return 1;
+  }
+
+  /**
+   * Overload that is new.
+   *
+   * @param name the name
+   * @param suffix the suffix
+   * @return the greeting
+   */
+  public String greet(String name, String suffix) {
+    return name + suffix;
+  }
+
+  /** Nested class that is new. */
+  public static class Fresh {
+    /** Creates it. */
+    public Fresh() {}
+  }
+
+  /** Nested enum that is new. */
+  public enum Mode {
+    /** On. */
+    ON,
+    /** Off. */
+    OFF
+  }
+
+  /**
+   * Greets a person, with a reworded comment.
    *
    * @param name the name
    * @return the greeting
@@ -78,7 +118,7 @@ public class Api {
   /** Method that becomes private. */
   public void hide() {}
 
-  /** Method that is untouched. */
+  /** Method that is untouched, with a reworded comment. */
   public void stable() {}
 
   /** Nested class that stays. */
