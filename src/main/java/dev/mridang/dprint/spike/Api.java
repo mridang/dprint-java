@@ -6,7 +6,7 @@ public class Api {
   public static final int KEEP_LIMIT = 10;
 
   /** Constant whose value changes. */
-  public static final int LIMIT = 10;
+  public static final int LIMIT = 20;
 
   /** Constant that is removed. */
   public static final int OLD_LIMIT = 5;
@@ -23,14 +23,54 @@ public class Api {
   /** Creates the fixture. */
   public Api() {}
 
+  /** Constant that is new. */
+  public static final int NEW_LIMIT = 1;
+
+  /** Field that is new. */
+  public String extraLabel;
+
+  /**
+   * Method that is new.
+   *
+   * @return one
+   */
+  public int extra() {
+    return 1;
+  }
+
+  /**
+   * Overload that is new.
+   *
+   * @param name the name
+   * @param suffix the suffix
+   * @return the greeting
+   */
+  public String greet(String name, String suffix) {
+    return name + suffix;
+  }
+
+  /** Nested class that is new. */
+  public static class Fresh {
+    /** Creates it. */
+    public Fresh() {}
+  }
+
+  /** Nested enum that is new. */
+  public enum Mode {
+    /** On. */
+    ON,
+    /** Off. */
+    OFF
+  }
+
   /**
    * Method whose parameter type changes.
    *
    * @param name the name
    * @return the greeting
    */
-  public String greet(String name) {
-    return name;
+  public String greet(int name) {
+    return "" + name;
   }
 
   /**
@@ -38,10 +78,11 @@ public class Api {
    *
    * @param a first
    * @param b second
+   * @param c third
    * @return the sum
    */
-  public int add(int a, int b) {
-    return a + b;
+  public int add(int a, int b, int c) {
+    return a + b + c;
   }
 
   /**
@@ -68,12 +109,6 @@ public class Api {
    * @param a the input
    */
   public void oldName(int a) {}
-
-  /** Method that is removed. */
-  public void removeMe() {}
-
-  /** Static method that is removed. */
-  public static void staticRemove() {}
 
   /** Method that becomes private. */
   public void hide() {}
@@ -104,9 +139,7 @@ public class Api {
     /** Stays. */
     RED,
     /** Stays. */
-    GREEN,
-    /** Removed. */
-    BLUE
+    GREEN
   }
 
   /** Nested interface. */
@@ -143,7 +176,7 @@ public class Api {
   }
 
   /** Class whose parent changes. */
-  public static class Child extends Base {
+  public static class Child extends OtherBase {
     /** Creates it. */
     public Child() {}
   }
