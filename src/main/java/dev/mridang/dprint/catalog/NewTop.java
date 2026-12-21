@@ -1,7 +1,7 @@
 package dev.mridang.dprint.catalog;
 
 /** Top-level class that is renamed. */
-public class OldTop {
+public class NewTop {
   /** Creates it. */
-  public OldTop() {}
+  public NewTop() {}
 }
