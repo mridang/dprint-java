@@ -5,6 +5,6 @@ public abstract class FreshAbs {
   /** Creates it. */
   public FreshAbs() {}
 
-  /** Is concrete now. */
-  public void becomesAbstract() {}
+  /** Is abstract now. */
+  public abstract void becomesAbstract();
 }
