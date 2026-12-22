@@ -5,4 +5,9 @@ package dev.mridang.dprint.catalog.v21safe;
  *
  * @param a the value
  */
-public record NbRec(int a) {}
+public record NbRec(int a) {
+  /** Creates it. */
+  public NbRec() {
+    this(0);
+  }
+}
