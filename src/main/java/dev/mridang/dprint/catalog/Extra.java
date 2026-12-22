@@ -15,13 +15,17 @@ public class Extra {
      *
      * @return the value
      */
-    String d() default "x";
+    String d() default "y";
   }
 
   /** Is a class whose constructor gains a throws. */
   public static class CtorThrows {
-    /** Creates it. */
-    public CtorThrows() {}
+    /**
+     * Creates it.
+     *
+     * @throws IOException never
+     */
+    public CtorThrows() throws IOException {}
   }
 
   /** Is an interface whose method return changes. */
@@ -31,39 +35,36 @@ public class Extra {
      *
      * @return the items
      */
-    List<String> items();
+    List<Integer> items();
   }
 
   /** Is an enum whose constant is renamed. */
   public enum Renamed {
-    /** The old. */
-    OLD
+    /** The new. */
+    NEW
   }
 
   /** Is an enum that loses an interface. */
-  public enum Impl implements Runnable {
+  public enum Impl {
     /** The a. */
-    A;
-
-    @Override
-    public void run() {}
+    A
   }
 
   /** Is a field that changes type. */
-  public List<String> listField;
+  public List<Integer> listField;
 
   /** Becomes package-private. */
-  protected void toPkg() {}
+  void toPkg() {}
 
   /** Becomes private. */
-  public int toPrivate;
+  private int toPrivate;
 
   /**
    * Stops being varargs.
    *
    * @param a the a
    */
-  public void vi(int... a) {}
+  public void vi(int a) {}
 
   /** Is a parent. */
   public static class Parent {
@@ -72,6 +73,9 @@ public class Extra {
 
     /** Overridden. */
     public void over() {}
+
+    /** Method that moves up. */
+    public void up() {}
   }
 
   /** Child that stops overriding. */
@@ -79,22 +83,16 @@ public class Extra {
     /** Creates it. */
     public Child() {}
 
-    /** Overridden. */
-    @Override
-    public void over() {}
   }
 
   /** Is a child whose method moves up. */
   public static class UpChild extends Parent {
     /** Creates it. */
     public UpChild() {}
-
-    /** Method that moves up. */
-    public void up() {}
   }
 
   /** Is a middle class. */
-  public static class Mid extends Parent {
+  public static class Mid extends Child {
     /** Creates it. */
     public Mid() {}
   }
@@ -102,7 +100,7 @@ public class Extra {
   /** Is an interface with a constant. */
   public interface Consts {
     /** Is a constant. */
-    int X = 1;
+    int X = 2;
   }
 
   /**
@@ -110,14 +108,14 @@ public class Extra {
    *
    * @param a the a
    */
-  public void dim(int[] a) {}
+  public void dim(int[][] a) {}
 
   /**
    * Wildcard bound changes.
    *
    * @return the list
    */
-  public List<? extends Number> wc() {
+  public List<? extends Integer> wc() {
     return null;
   }
 }
