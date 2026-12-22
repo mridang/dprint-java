@@ -4,8 +4,6 @@ package dev.mridang.dprint.catalog.fresh;
 public enum FreshEnum {
   /** First. */
   A,
-  /** Second. */
-  B,
   /** Third. */
   C
 }
