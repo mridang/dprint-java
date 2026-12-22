@@ -6,4 +6,4 @@ package dev.mridang.dprint.catalog.v21fresh;
  * @param a the number
  * @param b the text
  */
-public record BRec2(int a, String b) {}
+public record BRec2(String b, int a) {}

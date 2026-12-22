@@ -7,5 +7,5 @@ public @interface BAnn {
    *
    * @return the name
    */
-  String name() default "";
+  String title() default "";
 }
