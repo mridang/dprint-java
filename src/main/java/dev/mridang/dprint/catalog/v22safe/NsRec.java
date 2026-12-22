@@ -6,4 +6,11 @@ package dev.mridang.dprint.catalog.v22safe;
  * @param a the first
  * @param b the second
  */
-public record NsRec(int a, int b) {}
+public record NsRec(int a, int b) {
+  /** Validates. */
+  public NsRec {
+    if (a < 0) {
+      throw new IllegalArgumentException();
+    }
+  }
+}

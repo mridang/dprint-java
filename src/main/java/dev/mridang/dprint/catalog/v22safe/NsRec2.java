@@ -5,4 +5,14 @@ package dev.mridang.dprint.catalog.v22safe;
  *
  * @param a the value
  */
-public record NsRec2(int a) {}
+public record NsRec2(int a) {
+  /**
+   * Returns a.
+   *
+   * @return a
+   */
+  @Override
+  public int a() {
+    return a;
+  }
+}
