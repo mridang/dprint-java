@@ -5,5 +5,5 @@ public enum FreshEnum2 {
   /** First. */
   A,
   /** Second. */
-  Z
+  Y
 }

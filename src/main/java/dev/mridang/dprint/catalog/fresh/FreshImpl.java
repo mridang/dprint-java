@@ -1,7 +1,7 @@
 package dev.mridang.dprint.catalog.fresh;
 
 /** Loses an interface. */
-public class FreshImpl implements Comparable<FreshImpl> {
+public class FreshImpl {
   /** Creates it. */
   public FreshImpl() {}
 
@@ -11,7 +11,6 @@ public class FreshImpl implements Comparable<FreshImpl> {
    * @param o the other
    * @return the order
    */
-  @Override
   public int compareTo(FreshImpl o) {
     return 0;
   }

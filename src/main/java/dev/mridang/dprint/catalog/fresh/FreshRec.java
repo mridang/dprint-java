@@ -3,6 +3,6 @@ package dev.mridang.dprint.catalog.fresh;
 /**
  * A record whose component is renamed.
  *
- * @param a the component
+ * @param b the component
  */
-public record FreshRec(int a) {}
+public record FreshRec(int b) {}
