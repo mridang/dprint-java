@@ -5,11 +5,11 @@ public class Safe20 {
   /** Creates it. */
   public Safe20() {}
 
-  /** Comes first. */
-  public void order1() {}
-
   /** Comes second. */
   public void order2() {}
+
+  /** Comes first. */
+  public void order1() {}
 
   /**
    * Changes its body.
@@ -18,28 +18,33 @@ public class Safe20 {
    * @return the result
    */
   public int body(int a) {
-    return a + 1;
+    return a + 2;
   }
 
-  /** Is documented. */
+  /** Is documented in a clearer way. */
   public void doc() {}
 
   /** Is protected. */
-  protected void protVis() {}
+  public void protVis() {}
 
   /** Is final. */
-  public final void fin() {}
+  public void fin() {}
 
   /**
    * Has a parameter that is renamed.
    *
-   * @param old the value
+   * @param renamed the value
    */
-  public void renamedParam(int old) {}
+  public void renamedParam(int renamed) {}
 
-  private void priv() {}
+  private void privRenamed() {}
 
-  /** Is not deprecated yet. */
+  /**
+   * Is old.
+   *
+   * @deprecated use body
+   */
+  @Deprecated
   public void dep() {}
 
   /**
@@ -47,33 +52,39 @@ public class Safe20 {
    *
    * @return the number
    */
-  public Number narrow() {
+  public Integer narrow() {
     return 1;
   }
 
-  /** Returns nothing. */
-  public void v2i() {}
+  /**
+   * Returns an int.
+   *
+   * @return the int
+   */
+  public int v2i() {
+    return 0;
+  }
 
   /**
    * Takes an int.
    *
    * @param a the value
    */
-  public void widenP(int a) {}
+  public void widenP(long a) {}
 
   /**
    * Takes a string.
    *
    * @param a the value
    */
-  public void toObj(String a) {}
+  public void toObj(Object a) {}
 
   /**
    * Takes an array.
    *
    * @param a the value
    */
-  public void arr(String[] a) {}
+  public void arr(String... a) {}
 
   /**
    * Has a bound.
@@ -81,15 +92,15 @@ public class Safe20 {
    * @param <T> the type
    * @param a the value
    */
-  public <T extends Number> void bound(T a) {}
+  public <T> void bound(T a) {}
 
   /**
    * Has a type parameter that is renamed.
    *
-   * @param <T> the type
+   * @param <E> the type
    * @param a the value
    */
-  public <T> void renameTp(T a) {}
+  public <E> void renameTp(E a) {}
 
   /** Has no throws yet. */
   public void unchecked() {}
