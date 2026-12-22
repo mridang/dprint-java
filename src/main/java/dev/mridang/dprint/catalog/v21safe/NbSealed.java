@@ -1,7 +1,7 @@
 package dev.mridang.dprint.catalog.v21safe;
 
 /** Is sealed. */
-public sealed class NbSealed permits NbSealedSub {
+public class NbSealed {
   /** Creates it. */
   public NbSealed() {}
 }
