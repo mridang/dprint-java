@@ -7,5 +7,5 @@ public @interface Cfg {
    *
    * @return the size
    */
-  int size() default 1;
+  int size() default 2;
 }

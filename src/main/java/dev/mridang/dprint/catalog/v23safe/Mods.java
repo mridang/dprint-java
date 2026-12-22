@@ -1,6 +1,6 @@
 package dev.mridang.dprint.catalog.v23safe;
 
-/** Holds members that change in safe ways. */
+/** Holds members that change in ways that keep every caller working. */
 public class Mods {
   /** Is fixed. */
   public final int fin = 1;
@@ -13,6 +13,8 @@ public class Mods {
 
   /** Creates it. */
   public Mods() {}
+
+  void hidden() {}
 
   /** Syncs. */
   public void sync() {}
@@ -30,6 +32,7 @@ public class Mods {
    *
    * @param a the values
    */
+  @SafeVarargs
   public static void many(String... a) {}
 
   /**
@@ -37,13 +40,14 @@ public class Mods {
    *
    * @param a the value
    */
-  public void param(String a) {}
+  public void param(final String a) {}
 
   /**
    * Prints.
    *
    * @return the text
    */
+  @Override
   public String toString() {
     return "m";
   }

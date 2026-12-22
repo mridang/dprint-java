@@ -12,4 +12,12 @@ public class Gen {
    * @param a the value
    */
   public <T extends Comparable<T>> void cmp(T a) {}
+
+  /**
+   * Is new.
+   *
+   * @param <U> the type
+   * @param a the value
+   */
+  public <U> void added(U a) {}
 }
