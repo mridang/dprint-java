@@ -5,6 +5,4 @@ public class JUp extends JUpBase {
   /** Creates it. */
   public JUp() {}
 
-  /** Moves. */
-  public void moves() {}
 }

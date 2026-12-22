@@ -10,6 +10,7 @@ public class JOver {
    *
    * @return the text
    */
+  @Override
   public String toString() {
     return "x";
   }

@@ -12,5 +12,5 @@ public class JWild {
    *
    * @param c the collection
    */
-  public void take(Collection<?> c) {}
+  public void take(Collection<? extends Object> c) {}
 }

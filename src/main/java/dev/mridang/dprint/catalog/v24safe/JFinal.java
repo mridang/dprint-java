@@ -6,5 +6,5 @@ public final class JFinal {
   public JFinal() {}
 
   /** Runs. */
-  public void run() {}
+  public final void run() {}
 }
