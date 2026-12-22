@@ -3,25 +3,25 @@ package dev.mridang.dprint.catalog.v23safe;
 /** Holds members that change in safe ways. */
 public class Mods {
   /** Is fixed. */
-  public final int fin = 1;
+  public int fin = 1;
 
   /** Is stored. */
-  public int trans;
+  public transient int trans;
 
   /** Is six. */
-  public static final int SIX = 6;
+  public static final int SIX = 2 * 3;
 
   /** Creates it. */
   public Mods() {}
 
   /** Syncs. */
-  public void sync() {}
+  public synchronized void sync() {}
 
   /**
    * Orders its tags.
    *
-   * @param a the first
    * @param b the second
+   * @param a the first
    */
   public void order(int a, int b) {}
 

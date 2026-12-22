@@ -3,14 +3,14 @@ package dev.mridang.dprint.catalog.v23safe;
 /**
  * Converts.
  *
- * @param <T> the type
+ * @param <E> the type
  */
-public interface Conv<T> {
+public interface Conv<E> {
   /**
    * Converts a value.
    *
    * @param v the value
    * @return the result
    */
-  T conv(T v);
+  E conv(E v);
 }
