@@ -5,4 +5,4 @@ package dev.mridang.dprint.catalog.v21fresh;
  *
  * @param a the value
  */
-public record BRec(int a) {}
+public record BRec(long a) {}

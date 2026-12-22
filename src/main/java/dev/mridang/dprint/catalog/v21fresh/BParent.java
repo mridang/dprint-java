@@ -4,7 +4,4 @@ package dev.mridang.dprint.catalog.v21fresh;
 public class BParent {
   /** Creates it. */
   public BParent() {}
-
-  /** Is inherited. */
-  public void inh() {}
 }

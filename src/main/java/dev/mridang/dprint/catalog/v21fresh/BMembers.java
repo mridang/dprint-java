@@ -8,7 +8,7 @@ public class BMembers {
   public BMembers() {}
 
   /** Is a static field that becomes final. */
-  public static int sf = 0;
+  public static final int sf = 0;
 
   /** Is a static field that changes type. */
   public static String sfs;
@@ -16,8 +16,12 @@ public class BMembers {
   /** Is a long constant. */
   public static final long BIG = 1L;
 
-  /** Gains a throws clause. */
-  public static void thr() {}
+  /**
+   * Gains a throws clause.
+   *
+   * @throws java.io.IOException on failure
+   */
+  public static void thr() throws java.io.IOException {}
 
   /**
    * Returns a generic.
@@ -26,8 +30,8 @@ public class BMembers {
    * @param a the value
    * @return the value
    */
-  public <T> T get(T a) {
-    return a;
+  public <T> java.util.List<T> get(T a) {
+    return null;
   }
 
   /**
