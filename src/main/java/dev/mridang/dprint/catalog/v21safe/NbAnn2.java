@@ -7,5 +7,5 @@ public @interface NbAnn2 {
    *
    * @return the value
    */
-  String a();
+  String a() default "";
 }
