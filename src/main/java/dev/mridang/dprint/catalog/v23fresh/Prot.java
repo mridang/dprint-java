@@ -6,5 +6,5 @@ public class Prot {
   public Prot() {}
 
   /** Hooks. */
-  protected void hook() {}
+  void hook() {}
 }
