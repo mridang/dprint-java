@@ -3,9 +3,9 @@ package dev.mridang.dprint.catalog.safe;
 /**
  * Is generic.
  *
- * @param <T> the type
+ * @param <E> the type
  */
-public class SafeRen<T> {
+public class SafeRen<E> {
   /** Creates it. */
   public SafeRen() {}
 }
