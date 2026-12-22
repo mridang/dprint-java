@@ -5,5 +5,14 @@ public enum SafeEnum {
   /** First. */
   A,
   /** Second. */
-  B
+  B;
+
+  /**
+   * Labels it.
+   *
+   * @return the label
+   */
+  public String label() {
+    return name();
+  }
 }
