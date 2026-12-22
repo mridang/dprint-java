@@ -6,7 +6,7 @@ public class Outer {
   public Outer() {}
 
   /** Is inner. */
-  public class Inner {
+  public static class Inner {
     /** Creates it. */
     public Inner() {}
   }

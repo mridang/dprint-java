@@ -6,5 +6,5 @@ public class Stat {
   public Stat() {}
 
   /** Is static. */
-  public static void s() {}
+  public void s() {}
 }

@@ -6,5 +6,5 @@ public class Ren {
   public Ren() {}
 
   /** Has the old name. */
-  public void oldName() {}
+  public void newName() {}
 }
