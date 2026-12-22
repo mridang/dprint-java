@@ -4,4 +4,7 @@ package dev.mridang.dprint.catalog.v21safe;
 public interface NbIface {
   /** Runs. */
   void run();
+
+  /** Is new. */
+  int ADDED = 1;
 }
