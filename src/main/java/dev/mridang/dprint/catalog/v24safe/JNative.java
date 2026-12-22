@@ -6,5 +6,5 @@ public class JNative {
   public JNative() {}
 
   /** Runs. */
-  public void nat() {}
+  public native void nat();
 }

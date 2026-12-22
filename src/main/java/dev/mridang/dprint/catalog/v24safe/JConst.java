@@ -6,8 +6,8 @@ public class JConst {
   public JConst() {}
 
   /** The sum. */
-  public static final int TWO = 1 + 1;
+  public static final int TWO = 2;
 
   /** The text. */
-  public static final String TEXT = "a" + "b";
+  public static final String TEXT = "ab";
 }

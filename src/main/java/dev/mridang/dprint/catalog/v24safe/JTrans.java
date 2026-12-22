@@ -6,5 +6,5 @@ public class JTrans {
   public JTrans() {}
 
   /** The value. */
-  public int value;
+  public transient int value;
 }

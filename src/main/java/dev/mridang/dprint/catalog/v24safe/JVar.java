@@ -12,5 +12,6 @@ public class JVar {
    *
    * @param lists the lists
    */
+  @SafeVarargs
   public static void many(List<String>... lists) {}
 }

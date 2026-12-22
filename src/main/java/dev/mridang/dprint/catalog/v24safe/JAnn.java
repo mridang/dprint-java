@@ -11,5 +11,5 @@ public @interface JAnn {
    *
    * @return the name
    */
-  String name();
+  String name() default "x";
 }

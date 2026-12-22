@@ -6,5 +6,5 @@ public class JSync {
   public JSync() {}
 
   /** Runs. */
-  public void run() {}
+  public synchronized void run() {}
 }
