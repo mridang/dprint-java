@@ -8,12 +8,12 @@ public class NbCtors {
   /** Has a protected constructor. */
   public static class Prot {
     /** Creates it. */
-    protected Prot() {}
+    public Prot() {}
   }
 
   /** Has a constructor that gains an unchecked exception. */
   public static class Thr {
     /** Creates it. */
-    public Thr() {}
+    public Thr() throws IllegalArgumentException {}
   }
 }

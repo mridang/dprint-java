@@ -6,5 +6,5 @@ public abstract class NbAbs {
   public NbAbs() {}
 
   /** Becomes concrete. */
-  public abstract void absToConc();
+  public void absToConc() {}
 }
