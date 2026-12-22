@@ -5,9 +5,6 @@ public interface FIface {
   /** Stays. */
   void keep();
 
-  /** Goes away. */
-  void gone();
-
   /**
    * Is a default method.
    *

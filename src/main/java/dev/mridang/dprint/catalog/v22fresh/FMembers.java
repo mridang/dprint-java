@@ -2,34 +2,21 @@ package dev.mridang.dprint.catalog.v22fresh;
 
 /** Holds members that change in breaking ways. */
 public class FMembers {
-  /** Is removed. */
-  public int pubGone;
-
   /** Is boxed soon. */
   public int boxF;
 
   /** Creates it. */
   public FMembers() {}
 
-  /**
-   * Is removed.
-   *
-   * @param a the value
-   */
-  public FMembers(int a) {}
-
-  /** Is removed. */
-  public static void statGone() {}
-
   /** Is public now. */
-  public void toPkg() {}
+  void toPkg() {}
 
   /**
    * Returns an int.
    *
    * @return the value
    */
-  public int retInt() {
+  public Integer retInt() {
     return 0;
   }
 
@@ -38,7 +25,7 @@ public class FMembers {
    *
    * @param a the value
    */
-  public void parInt(int a) {}
+  public void parInt(Integer a) {}
 
   /** Is protected now. */
   protected static class ProtN {
