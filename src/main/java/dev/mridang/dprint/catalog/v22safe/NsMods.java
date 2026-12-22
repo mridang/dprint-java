@@ -5,15 +5,16 @@ import java.io.IOException;
 /** Holds members that change in safe ways. */
 public class NsMods {
   /** Is a counter. */
-  public int vol;
+  public volatile int vol;
 
   /** Is initialised. */
-  public int init = 1;
+  public int init = 2;
 
   /** Creates it. */
   public NsMods() {}
 
   /** Is not suppressed. */
+  @SuppressWarnings("unchecked")
   public void supp() {}
 
   /**
@@ -21,31 +22,36 @@ public class NsMods {
    *
    * @param a the value
    */
-  public void marked(String a) {}
+  public void marked(@NsMark String a) {}
 
   /**
    * Is deprecated.
    *
    * @deprecated use something else
    */
-  @Deprecated
+  @Deprecated(since = "2")
   public void dep2() {}
 
-  /** Has no see tag. */
+  /**
+   * Has a see tag.
+   *
+   * @see #supp()
+   */
   public void seeTag() {}
 
   /**
    * Throws a broad exception.
    *
    * @throws Exception on failure
+   * @throws IOException on io failure
    */
-  public void broad() throws Exception {}
+  public void broad() throws Exception, IOException {}
 
   /**
    * Throws in one order.
    *
-   * @throws IOException on failure
    * @throws InterruptedException when interrupted
+   * @throws IOException on failure
    */
-  public void order() throws IOException, InterruptedException {}
+  public void order() throws InterruptedException, IOException {}
 }
