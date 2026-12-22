@@ -7,7 +7,7 @@ public interface BIface {
    *
    * @return the number
    */
-  default int give() {
+  default long give() {
     return 1;
   }
 }

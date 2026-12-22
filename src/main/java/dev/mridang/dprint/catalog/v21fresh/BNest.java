@@ -8,8 +8,6 @@ public class BNest {
   /** Is a nested enum. */
   public enum NE {
     /** The a. */
-    A,
-    /** The b. */
-    B
+    A
   }
 }
