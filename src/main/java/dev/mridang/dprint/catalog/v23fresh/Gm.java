@@ -11,9 +11,10 @@ public class Gm {
    * Takes a value.
    *
    * @param <T> the type
+   * @param <U> the other type
    * @param a the value
    */
-  public <T> void gm(T a) {}
+  public <T, U> void gm(T a) {}
 
   /**
    * Takes a bound value.
@@ -21,14 +22,14 @@ public class Gm {
    * @param <T> the type
    * @param a the value
    */
-  public <T> void bound(T a) {}
+  public <T extends Number> void bound(T a) {}
 
   /**
    * Takes a list.
    *
    * @param l the list
    */
-  public void nar(List<? extends Object> l) {}
+  public void nar(List<String> l) {}
 
   /**
    * Returns a list.
