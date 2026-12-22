@@ -6,25 +6,25 @@ public class Consts {
   public Consts() {}
 
   /** Is a string. */
-  public static final String C1 = "one";
+  public static final String C1 = "two";
 
   /** Is a boolean. */
-  public static final boolean C2 = true;
+  public static final boolean C2 = false;
 
   /** Is a char. */
-  public static final char C3 = 'a';
+  public static final char C3 = 'b';
 
   /** Stops being final. */
-  public static final int C4 = 1;
+  public static int C4 = 1;
 
   /** Stops being static. */
-  public static final int C5 = 1;
+  public final int C5 = 1;
 
   /** Becomes long. */
-  public static final int C6 = 1;
+  public static final long C6 = 1;
 
   /** Is a double. */
-  public static final double C15 = 1.5;
+  public static final double C15 = 2.5;
 
   /** Is an annotation. */
   public @interface Ann {
@@ -33,7 +33,7 @@ public class Consts {
      *
      * @return the value
      */
-    String d() default "x";
+    String d();
 
     /**
      * Stays.
@@ -43,23 +43,18 @@ public class Consts {
     String s() default "x";
 
     /**
+     * New.
+     *
+     * @return the value
+     */
+    String n();
+
+    /**
      * Changes type.
      *
      * @return the value
      */
-    String t() default "x";
-  }
-
-  /** Class that moves to another package. */
-  public static class Moved {
-    /** Creates it. */
-    public Moved() {}
-  }
-
-  /** Nested class that moves to the top level. */
-  public static class Inner {
-    /** Creates it. */
-    public Inner() {}
+    int t() default 1;
   }
 
   /** Is a parent. */
@@ -67,19 +62,30 @@ public class Consts {
     /** Creates it. */
     public Parent() {}
 
-    /** Method that moves down. */
-    public void moveDown() {}
   }
 
   /** Is a child. */
   public static class Child extends Parent {
     /** Creates it. */
     public Child() {}
+
+    /** Method that moves down. */
+    public void moveDown() {}
   }
 
-  /** Method that becomes deprecated. */
+  /**
+   * Method that becomes deprecated.
+   *
+   * @deprecated use something else
+   */
+  @Deprecated
   public void dep1() {}
 
-  /** Method that becomes deprecated for removal. */
+  /**
+   * Method that becomes deprecated for removal.
+   *
+   * @deprecated use something else
+   */
+  @Deprecated(forRemoval = true)
   public void dep2() {}
 }
