@@ -7,11 +7,11 @@ public class NbMethods {
   /** Is a list. */
   public static final List<String> LIST = List.of("a");
 
-  /** Is the first field. */
-  public int f1;
-
   /** Is the second field. */
   public int f2;
+
+  /** Is the first field. */
+  public int f1;
 
   /** Creates it. */
   public NbMethods() {}
@@ -58,5 +58,5 @@ public class NbMethods {
    */
   public <T> void gm(T a) {}
 
-  private int secret;
+  private long secret;
 }
