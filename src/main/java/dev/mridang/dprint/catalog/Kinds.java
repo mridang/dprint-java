@@ -12,47 +12,49 @@ public class Kinds {
   }
 
   /** Class that becomes an interface. */
-  public static class K1 {
-    /** Creates it. */
-    public K1() {}
-  }
+  public interface K1 {}
 
   /** Interface that becomes a class. */
-  public interface K2 {}
+  public static class K2 {
+    /** Creates it. */
+    public K2() {}
+  }
 
   /** Class that becomes an enum. */
-  public static class K3 {
-    /** Creates it. */
-    public K3() {}
-  }
-
-  /** Class that becomes a record. */
-  public static class K4 {
-    /** Creates it. */
-    public K4() {}
-  }
-
-  /**
-   * Record that becomes a class.
-   *
-   * @param a the a
-   */
-  public record K5(int a) {}
-
-  /** Enum that becomes a class. */
-  public enum K6 {
+  public enum K3 {
     /** The a. */
     A
   }
 
+  /**
+   * Class that becomes a record.
+   *
+   * @param a the a
+   */
+  public record K4(int a) {}
+
+  /**
+   * Record that becomes a class.
+   */
+  public static class K5 {
+    /** Creates it. */
+    public K5() {}
+  }
+
+  /** Enum that becomes a class. */
+  public static class K6 {
+    /** Creates it. */
+    public K6() {}
+  }
+
   /** Static class that becomes inner. */
-  public static class K7 {
+  public class K7 {
     /** Creates it. */
     public K7() {}
   }
 
   /** Interface that becomes sealed. */
-  public interface K8 {}
+  public sealed interface K8 permits K8Impl {}
 
   /** Implements the interface. */
   public static final class K8Impl implements K8 {
@@ -61,16 +63,16 @@ public class Kinds {
   }
 
   /** Class that loses its superclass. */
-  public static class K9 extends Base {
+  public static class K9 {
     /** Creates it. */
     public K9() {}
   }
 
   /** Interface that loses a super-interface. */
-  public interface K10 extends Runnable {}
+  public interface K10 {}
 
   /** Class that gains an interface. */
-  public static class K11 {
+  public static class K11 implements java.io.Serializable {
     /** Creates it. */
     public K11() {}
   }
@@ -79,30 +81,32 @@ public class Kinds {
    * Record that gains a component.
    *
    * @param a the a
+   * @param b the b
    */
-  public record K12(int a) {}
+  public record K12(int a, int b) {}
 
   /**
    * Record that loses a component.
    *
    * @param a the a
-   * @param b the b
    */
-  public record K13(int a, int b) {}
+  public record K13(int a) {}
 
   /** Enum whose constants are reordered. */
   public enum K14 {
+    /** The c. */
+    C,
     /** The a. */
     A,
     /** The b. */
-    B,
-    /** The c. */
-    C
+    B
   }
 
   /** Enum that gains a constant. */
   public enum K15 {
     /** The a. */
-    A
+    A,
+    /** The b. */
+    B
   }
 }
