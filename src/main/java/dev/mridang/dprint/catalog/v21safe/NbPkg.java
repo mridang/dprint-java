@@ -1,5 +1,7 @@
 package dev.mridang.dprint.catalog.v21safe;
 
-class NbPkg {
-  NbPkg() {}
+/** Is public now. */
+public class NbPkg {
+  /** Creates it. */
+  public NbPkg() {}
 }
