@@ -10,41 +10,40 @@ public class Fresh20 {
   public Fresh20() {}
 
   /** Is an int field. */
-  public int pubField;
+  public long pubField;
 
   /** Is a public field. */
-  public int toProt;
+  protected int toProt;
 
   /**
    * Takes varargs.
    *
    * @param a the values
    */
-  public void vl(int... a) {}
+  public void vl(long... a) {}
 
   /**
    * Takes a nested generic.
    *
    * @param m the map
    */
-  public void nest(Map<String, List<Integer>> m) {}
+  public void nest(Map<String, List<String>> m) {}
 
   /**
    * Takes an array.
    *
    * @param a the array
    */
-  public void dim(int[] a) {}
+  public void dim(int[][] a) {}
 
-  /** Is public now. */
-  public void toPriv() {}
+  private void toPriv() {}
 
   /**
    * Returns a list.
    *
    * @return the list
    */
-  public List<String> coll() {
+  public java.util.Set<String> coll() {
     return null;
   }
 
@@ -52,8 +51,9 @@ public class Fresh20 {
    * Throws one exception.
    *
    * @throws IOException on failure
+   * @throws java.util.concurrent.TimeoutException on timeout
    */
-  public void multiThrows() throws IOException {}
+  public void multiThrows() throws IOException, java.util.concurrent.TimeoutException {}
 
   /**
    * Has a bound.
@@ -61,18 +61,14 @@ public class Fresh20 {
    * @param <T> the type
    * @param a the value
    */
-  public <T extends Comparable<T>> void inter(T a) {}
+  public <T extends Number & Comparable<T>> void inter(T a) {}
 
   /**
    * Takes an object.
    *
    * @param o the value
    */
-  public void narrowP(Object o) {}
+  public void narrowP(String o) {}
 
-  /** Is a protected nested class. */
-  protected static class ProtNested {
-    /** Creates it. */
-    public ProtNested() {}
-  }
+  static class ProtNested {}
 }
