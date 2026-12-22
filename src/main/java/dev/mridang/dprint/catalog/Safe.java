@@ -5,36 +5,68 @@ public class Safe {
   /** Creates it. */
   public Safe() {}
 
-  /** Doc comment that is reworded. */
+  /**
+   * Constructor that is new.
+   *
+   * @param a the a
+   */
+  public Safe(int a) {}
+
+  /** Method that is new. */
+  public void added() {}
+
+  /**
+   * Overload that is new.
+   *
+   * @param a the a
+   */
+  public void doc(int a) {}
+
+  /** Doc comment, now with different words. */
   public void doc() {}
 
   /** Final method that stops being final. */
-  public final void unfinal() {}
+  public void unfinal() {}
 
   /**
    * Parameter that is renamed.
    *
-   * @param old the old
+   * @param fresh the fresh
    */
-  public void rename(int old) {}
+  public void rename(int fresh) {}
 
   /** Is an interface. */
   public interface Iface {
     /** Method that stays. */
     void stays();
+
+    /** Static method that is new. */
+    static void stat() {}
+
+    /** Default method that is new. */
+    default void fresh() {}
+  }
+
+  /** Class that is new. */
+  public static class Fresh {
+    /** Creates it. */
+    public Fresh() {}
   }
 
   /** Final class that stops being final. */
-  public static final class WasFinal {
+  public static class WasFinal {
     /** Creates it. */
     public WasFinal() {}
   }
 
   /** Abstract class that stops being abstract. */
-  public abstract static class WasAbstract {
+  public static class WasAbstract {
     /** Creates it. */
     public WasAbstract() {}
   }
+
+  /** Constant that is new. */
+  public static final int NEW_CONST = 1;
 
   /** Base class for the override. */
   public static class Base {
@@ -50,7 +82,7 @@ public class Safe {
     /** Creates it. */
     public Overrider() {}
 
-    @Override
+    /** Overridden method. */
     public void run() {}
   }
 
@@ -62,11 +94,20 @@ public class Safe {
      * @return the value
      */
     String s() default "";
+
+    /**
+     * New.
+     *
+     * @return the value
+     */
+    String extra() default "";
   }
 
   /** Is an enum. */
   public enum E {
     /** The a. */
-    A
+    A,
+    /** The b. */
+    B
   }
 }
