@@ -11,47 +11,48 @@ public class Sigs {
    * Gains a parameter.
    *
    * @param a the a
+   * @param b the b
    * @return a
    */
-  public int addParam(int a) {
+  public int addParam(int a, int b) {
     return a;
   }
 
   /**
    * Swaps its parameters.
    *
-   * @param a the a
    * @param b the b
+   * @param a the a
    */
-  public void swap(String a, int b) {}
+  public void swap(int b, String a) {}
 
   /**
    * Changes a generic argument.
    *
    * @param a the a
    */
-  public void gen(List<String> a) {}
+  public void gen(List<Integer> a) {}
 
   /**
    * Stops being varargs.
    *
    * @param a the a
    */
-  public void va(String... a) {}
+  public void va(String[] a) {}
 
   /**
    * Becomes varargs.
    *
    * @param a the a
    */
-  public void av(String[] a) {}
+  public void av(String... a) {}
 
   /**
    * Return type narrows.
    *
    * @return a number
    */
-  public Number retSub() {
+  public Integer retSub() {
     return 1;
   }
 
@@ -60,28 +61,31 @@ public class Sigs {
    *
    * @return an integer
    */
-  public Integer retSuper() {
+  public Number retSuper() {
     return 1;
   }
 
-  /** Return type void becomes int. */
-  public void v2i() {}
+  /**
+   * Return type void becomes int.
+   *
+   * @return one
+   */
+  public int v2i() {
+    return 1;
+  }
 
   /**
    * Return type int becomes void.
    *
-   * @return one
    */
-  public int i2v() {
-    return 1;
-  }
+  public void i2v() {}
 
   /**
    * Return generic changes.
    *
    * @return the list
    */
-  public List<String> lst() {
+  public List<Integer> lst() {
     return null;
   }
 
@@ -90,28 +94,28 @@ public class Sigs {
    *
    * @param a the a
    */
-  public void widenP(int a) {}
+  public void widenP(long a) {}
 
   /**
    * Parameter widens to object.
    *
    * @param a the a
    */
-  public void toObj(String a) {}
+  public void toObj(Object a) {}
 
   /**
    * Parameter is renamed.
    *
-   * @param old the old
+   * @param renamed the renamed
    */
-  public void rn(int old) {}
+  public void rn(int renamed) {}
 
   /**
    * Return widens.
    *
    * @return the value
    */
-  public int widenRet() {
+  public long widenRet() {
     return 1;
   }
 
@@ -122,6 +126,6 @@ public class Sigs {
      *
      * @param a the a
      */
-    public Ctor(String a) {}
+    public Ctor(Integer a) {}
   }
 }
