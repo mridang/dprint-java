@@ -10,7 +10,7 @@ public class KThrows {
   /**
    * Runs.
    *
-   * @throws IOException on failure
+   * @throws Exception on failure
    */
-  public void run() throws IOException {}
+  public void run() throws Exception {}
 }

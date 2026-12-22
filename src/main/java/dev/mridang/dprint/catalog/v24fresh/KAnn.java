@@ -7,5 +7,5 @@ public @interface KAnn {
    *
    * @return the size
    */
-  int size();
+  String size();
 }

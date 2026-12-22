@@ -12,7 +12,7 @@ public class KRet {
    *
    * @return the list
    */
-  public List<String> names() {
+  public List<Integer> names() {
     return null;
   }
 }

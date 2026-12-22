@@ -6,8 +6,8 @@ public class KStatic {
   public KStatic() {}
 
   /** Becomes static. */
-  public void toStatic() {}
+  public static void toStatic() {}
 
   /** Becomes an instance method. */
-  public static void toInstance() {}
+  public void toInstance() {}
 }

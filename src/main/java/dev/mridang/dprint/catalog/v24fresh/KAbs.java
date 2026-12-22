@@ -7,4 +7,7 @@ public abstract class KAbs {
 
   /** Runs. */
   public void run() {}
+
+  /** Must be implemented. */
+  public abstract void must();
 }

@@ -6,5 +6,5 @@ public class KField {
   public KField() {}
 
   /** The value. */
-  public int value;
+  public final int value = 0;
 }

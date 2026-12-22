@@ -5,7 +5,7 @@ package dev.mridang.dprint.catalog.v24fresh;
  *
  * @param <T> the type
  */
-public class KBound<T> {
+public class KBound<T extends Number> {
   /** Creates it. */
   public KBound() {}
 }
