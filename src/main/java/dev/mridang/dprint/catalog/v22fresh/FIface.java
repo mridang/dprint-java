@@ -13,7 +13,7 @@ public interface FIface {
    *
    * @return one
    */
-  default int def() {
+  static int def() {
     return 1;
   }
 }

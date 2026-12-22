@@ -6,7 +6,7 @@ public class FMembers {
   public int pubGone;
 
   /** Is boxed soon. */
-  public int boxF;
+  public Integer boxF;
 
   /** Creates it. */
   public FMembers() {}
@@ -41,7 +41,7 @@ public class FMembers {
   public void parInt(int a) {}
 
   /** Is protected now. */
-  protected static class ProtN {
+  private static class ProtN {
     /** Creates it. */
     public ProtN() {}
   }
