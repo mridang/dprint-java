@@ -5,7 +5,7 @@ import java.util.List;
 /** Holds methods that change in safe ways. */
 public class NbMethods {
   /** Is a list. */
-  public static final List<String> LIST = List.of("a");
+  public static final List<String> LIST = List.of("a", "b");
 
   /** Is the first field. */
   public int f1;
@@ -13,11 +13,15 @@ public class NbMethods {
   /** Is the second field. */
   public int f2;
 
+  static {
+    System.getProperty("x");
+  }
+
   /** Creates it. */
   public NbMethods() {}
 
   /** Throws an unchecked exception. */
-  public void unthrow() throws IllegalStateException {}
+  public void unthrow() {}
 
   /**
    * Has varargs.
@@ -25,30 +29,30 @@ public class NbMethods {
    * @param <T> the type
    * @param a the values
    */
+  @SafeVarargs
   public final <T> void sv(T... a) {}
 
   /** Is not synchronized. */
-  public void sync() {}
+  public synchronized void sync() {}
 
   /**
    * Has a parameter.
    *
    * @param a the value
    */
-  public void fp(int a) {}
+  public void fp(final int a) {}
 
-  /**
-   * Is deprecated.
-   *
-   * @deprecated use something else
-   */
-  @Deprecated
+  /** Is not deprecated. */
   public void dep() {}
 
-  /** Is documented. */
+  /**
+   * Is documented.
+   *
+   * @since 2.0
+   */
   public void documented() {}
 
-  void hidden() {}
+  void hidden2() {}
 
   /**
    * Has a type parameter.
@@ -58,5 +62,16 @@ public class NbMethods {
    */
   public <T> void gm(T a) {}
 
+  /**
+   * Has a type parameter.
+   *
+   * @param <T> the type
+   * @param a the value
+   * @param b the count
+   */
+  public <T> void gm(T a, int b) {}
+
   private int secret;
+
+  private int added;
 }
