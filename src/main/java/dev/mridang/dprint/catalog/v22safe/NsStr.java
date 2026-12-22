@@ -4,4 +4,14 @@ package dev.mridang.dprint.catalog.v22safe;
 public class NsStr {
   /** Creates it. */
   public NsStr() {}
+
+  /**
+   * Prints.
+   *
+   * @return the text
+   */
+  @Override
+  public String toString() {
+    return "s";
+  }
 }

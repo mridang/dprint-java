@@ -6,7 +6,7 @@ public class NsNested {
   public NsNested() {}
 
   /** Is nested. */
-  public enum E {
+  public static enum E {
     /** The a. */
     A
   }
