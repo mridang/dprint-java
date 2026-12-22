@@ -11,5 +11,5 @@ public class Gen {
    * @param <T> the type
    * @param a the value
    */
-  public <T extends Comparable<T>> void cmp(T a) {}
+  public <T extends Comparable<? super T>> void cmp(T a) {}
 }

@@ -12,5 +12,5 @@ public class Wide {
    *
    * @param l the list
    */
-  public void take(List<String> l) {}
+  public void take(List<? extends CharSequence> l) {}
 }
