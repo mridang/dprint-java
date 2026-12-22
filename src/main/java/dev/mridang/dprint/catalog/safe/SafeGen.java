@@ -5,7 +5,7 @@ package dev.mridang.dprint.catalog.safe;
  *
  * @param <T> the type
  */
-public class SafeGen<T extends Number> {
+public class SafeGen<T> {
   /** Creates it. */
   public SafeGen() {}
 }

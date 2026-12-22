@@ -2,8 +2,28 @@ package dev.mridang.dprint.catalog.safe;
 
 /** Is the main class for the safe changes. */
 public class Safe20 {
+  /** Is a new constant. */
+  public static final int ADDED = 1;
+
   /** Creates it. */
   public Safe20() {}
+
+  /**
+   * Creates it with a value.
+   *
+   * @param a the value
+   */
+  public Safe20(int a) {}
+
+  /** Is new. */
+  public void added() {}
+
+  /**
+   * Is a new overload.
+   *
+   * @param a the value
+   */
+  public void body(String a) {}
 
   /** Comes first. */
   public void order1() {}
@@ -91,6 +111,10 @@ public class Safe20 {
    */
   public <T> void renameTp(T a) {}
 
-  /** Has no throws yet. */
-  public void unchecked() {}
+  /**
+   * Throws an unchecked exception.
+   *
+   * @throws IllegalStateException if broken
+   */
+  public void unchecked() throws IllegalStateException {}
 }
