@@ -5,8 +5,8 @@ public class BCtor2 {
   /**
    * Creates it.
    *
-   * @param a the text
    * @param b the number
+   * @param a the text
    */
-  public BCtor2(String a, int b) {}
+  public BCtor2(int b, String a) {}
 }

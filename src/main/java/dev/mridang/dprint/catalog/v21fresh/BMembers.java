@@ -11,10 +11,10 @@ public class BMembers {
   public static int sf = 0;
 
   /** Is a static field that changes type. */
-  public static String sfs;
+  public static int sfs;
 
   /** Is a long constant. */
-  public static final long BIG = 1L;
+  public static final long BIG = 2L;
 
   /** Gains a throws clause. */
   public static void thr() {}
@@ -36,22 +36,21 @@ public class BMembers {
    * @param <T> the type
    * @param a the value
    */
-  public <T extends Number> void nb(T a) {}
+  public <T extends Integer> void nb(T a) {}
 
   /**
    * Loses a parameter.
    *
    * @param a the first
-   * @param b the second
    */
-  public void rm(int a, int b) {}
+  public void rm(int a) {}
 
   /**
    * Returns an array.
    *
    * @return the array
    */
-  public int[] arr() {
+  public int[][] arr() {
     return null;
   }
 
@@ -60,5 +59,5 @@ public class BMembers {
    *
    * @param a the values
    */
-  public void coll(Collection<String> a) {}
+  public void coll(java.util.List<String> a) {}
 }
