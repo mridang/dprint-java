@@ -4,11 +4,10 @@ package dev.mridang.spike.v25;
 public class JDepA {
   /** Creates. */
   public JDepA() { }
-  @Deprecated
   /**
    * Old.
    * @deprecated use other
    */
-  public void m() { }
+  @Deprecated public void m() { }
 
 }
