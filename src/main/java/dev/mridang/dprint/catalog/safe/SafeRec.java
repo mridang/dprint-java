@@ -5,4 +5,13 @@ package dev.mridang.dprint.catalog.safe;
  *
  * @param a the component
  */
-public record SafeRec(int a) {}
+public record SafeRec(int a) {
+  /**
+   * Makes one.
+   *
+   * @return the record
+   */
+  public static SafeRec zero() {
+    return new SafeRec(0);
+  }
+}

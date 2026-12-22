@@ -5,5 +5,7 @@ public enum SafeEnum {
   /** First. */
   A,
   /** Second. */
-  B
+  B,
+  /** Third. */
+  C
 }

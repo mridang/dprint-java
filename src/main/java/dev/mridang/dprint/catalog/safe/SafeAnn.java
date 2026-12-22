@@ -8,4 +8,11 @@ public @interface SafeAnn {
    * @return the value
    */
   String a() default "";
+
+  /**
+   * Is the second.
+   *
+   * @return the value
+   */
+  int b() default 0;
 }
