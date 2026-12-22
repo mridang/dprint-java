@@ -8,4 +8,11 @@ public @interface Ann {
    * @return v
    */
   int v() default 1;
+
+  /**
+   * Returns the name.
+   *
+   * @return the name
+   */
+  String name();
 }

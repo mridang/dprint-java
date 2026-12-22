@@ -35,7 +35,7 @@ public class Gm {
    *
    * @return the list
    */
-  public List<String> get() {
+  public List<Object> get() {
     return null;
   }
 }
