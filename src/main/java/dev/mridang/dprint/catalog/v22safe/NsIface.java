@@ -3,8 +3,10 @@ package dev.mridang.dprint.catalog.v22safe;
 /** Is an interface. */
 public interface NsIface {
   /** Runs. */
-  void run();
+  public void run();
 
   /** Helps. */
   default void helper() {}
+
+  private void hidden() {}
 }

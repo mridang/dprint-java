@@ -4,7 +4,4 @@ package dev.mridang.dprint.catalog.v22safe;
 public class NsMoved extends NsMovedBase {
   /** Creates it. */
   public NsMoved() {}
-
-  /** Moves. */
-  public void movable() {}
 }
