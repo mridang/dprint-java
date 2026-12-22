@@ -7,6 +7,6 @@ public class JRename {
   /**
    * Old.
    */
-  public void oldName() { }
+  public void newName() { }
 
 }

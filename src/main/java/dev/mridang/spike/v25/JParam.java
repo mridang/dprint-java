@@ -7,7 +7,8 @@ public class JParam {
   /**
    * Takes.
    * @param a the a
+   * @param b the b
    */
-  public void f(int a) { }
+  public void f(int a, int b) { }
 
 }

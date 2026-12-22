@@ -7,6 +7,6 @@ public final class JFinal {
   /**
    * Runs.
    */
-  public void run() { }
+  public final void run() { }
 
 }

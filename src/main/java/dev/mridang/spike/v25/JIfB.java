@@ -6,4 +6,8 @@ public interface JIfB {
    * One.
    */
   void one();
+  /**
+   * Two.
+   */
+  default void two() { }
 }

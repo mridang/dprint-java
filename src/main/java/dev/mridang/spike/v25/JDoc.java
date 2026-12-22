@@ -1,11 +1,11 @@
 package dev.mridang.spike.v25;
 
-/** Old. */
+/** New longer class doc. */
 public class JDoc {
   /** Creates. */
   public JDoc() { }
   /**
-   * Original doc.
+   * A much longer description. It explains things.
    */
   public void m() { }
 

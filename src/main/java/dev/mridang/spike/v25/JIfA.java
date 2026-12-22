@@ -6,4 +6,8 @@ public interface JIfA {
    * One.
    */
   void one();
+  /**
+   * Two.
+   */
+  void two();
 }

@@ -11,6 +11,6 @@ public class JRetB {
    * Gets.
    * @return the value
    */
-  public List<String> get() { return null; }
+  public Collection<String> get() { return null; }
 
 }

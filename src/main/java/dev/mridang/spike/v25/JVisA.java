@@ -7,6 +7,6 @@ public class JVisA {
   /**
    * Method.
    */
-  public void m() { }
+  protected void m() { }
 
 }

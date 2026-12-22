@@ -6,6 +6,7 @@ public class JThrows {
   public JThrows() { }
   /**
    * Runs.
+   * @throws Exception when it fails
    */
-  public void run() { }
+  public void run() throws Exception { }
 }

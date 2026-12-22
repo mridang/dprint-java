@@ -8,6 +8,6 @@ public class JRetA {
    * Gets.
    * @return the value
    */
-  public int get() { return 0; }
+  public long get() { return 0; }
 
 }

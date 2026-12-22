@@ -7,6 +7,6 @@ public class JVisB {
   /**
    * Method.
    */
-  protected void m() { }
+  public void m() { }
 
 }

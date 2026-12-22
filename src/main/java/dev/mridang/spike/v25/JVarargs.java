@@ -8,6 +8,6 @@ public class JVarargs {
    * Takes.
    * @param a the a
    */
-  public void f(String[] a) { }
+  public void f(String... a) { }
 
 }

@@ -7,6 +7,6 @@ public class JFinalReal {
   /**
    * Runs.
    */
-  public void run() { }
+  public final void run() { }
 
 }

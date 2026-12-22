@@ -10,6 +10,6 @@ public class JWild {
    * Takes.
    * @param c the c
    */
-  public void take(Collection<?> c) { }
+  public void take(Collection<? extends Object> c) { }
 
 }

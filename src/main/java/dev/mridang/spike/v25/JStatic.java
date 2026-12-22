@@ -7,6 +7,6 @@ public class JStatic {
   /**
    * Takes.
    */
-  public void f() { }
+  static public void f() { }
 
 }

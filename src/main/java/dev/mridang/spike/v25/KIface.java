@@ -6,5 +6,5 @@ public interface KIface {
    * Takes.
    * @param v the v
    */
-  void take(int v);
+  void take(String v);
 }

@@ -5,7 +5,7 @@ public class JConst {
   /** Creates. */
   public JConst() { }
   /** The limit. */
-  public static final int LIMIT = 10;
+  public static final int LIMIT = 20;
   /** The name. */
-  public static final String NAME = "a";
+  public static final String NAME = "a" + "b";
 }

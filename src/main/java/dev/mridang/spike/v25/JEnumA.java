@@ -5,5 +5,7 @@ public enum JEnumA {
   /** A. */
   A,
   /** B. */
-  B
+  B,
+  /** C. */
+  C
 }

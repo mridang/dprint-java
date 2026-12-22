@@ -10,6 +10,6 @@ public class JWildReal {
    * Takes.
    * @param c the c
    */
-  public void take(Collection<?> c) { }
+  public void take(Collection<String> c) { }
 
 }

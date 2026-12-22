@@ -7,6 +7,6 @@ public class JVisC {
   /**
    * Method.
    */
-  public void m() { }
+  private void m() { }
 
 }

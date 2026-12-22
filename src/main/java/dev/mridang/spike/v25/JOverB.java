@@ -9,10 +9,5 @@ public class JOverB {
    * @param a the a
    */
   public void f(int a) { }
-  /**
-   * Two.
-   * @param a the a
-   */
-  public void f(String a) { }
 
 }
