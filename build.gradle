@@ -236,6 +236,11 @@ tasks.named('compileGjfJava') {
     options.errorprone.enabled = false
 }
 
+// Each release changes the version constant, which is not a change to the documented API.
+tasks.named('javadoc') {
+    exclude '**/PluginVersion.java'
+}
+
 tasks.named('compileJava') {
     options.compilerArgs.addAll(javacExports)
 }
