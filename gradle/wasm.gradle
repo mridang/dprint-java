@@ -68,8 +68,8 @@ tasks.register('disassemble', Exec) {
     commandLine binaryen('wasm-dis'), '-all', input.path, '-o', output.path
 }
 
-// dprint never calls TeaVM's _start export, which sets up the heap, so it is chained into the
-// start section of the module.
+// TeaVM's _start export sets up the heap. It is chained into the start section of the module and
+// its export is removed, because dprint refuses a WASI command.
 tasks.register('chainStart', JavaExec) {
     dependsOn 'disassemble'
     def input = layout.buildDirectory.file('teavm/stripped.wat').get().asFile

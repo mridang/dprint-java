@@ -9,8 +9,10 @@ import com.dylibso.chicory.runtime.Instance;
 import com.dylibso.chicory.runtime.Memory;
 import com.dylibso.chicory.wasm.Parser;
 import com.dylibso.chicory.wasm.WasmModule;
+import com.dylibso.chicory.wasm.types.ExportSection;
 import java.io.File;
 import java.nio.charset.StandardCharsets;
+import java.util.stream.IntStream;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
@@ -41,6 +43,15 @@ class PluginTest {
   private static String formatted() {
     ExportFunction text = instance.export("get_formatted_text");
     return read(text.apply()[0]);
+  }
+
+  @Test
+  void isNotAWasiCommand() {
+    ExportSection exports =
+        Parser.parse(new File(System.getProperty("plugin.wasm"))).exportSection();
+    assertTrue(
+        IntStream.range(0, exports.exportCount())
+            .noneMatch(i -> "_start".equals(exports.getExport(i).name())));
   }
 
   @Test

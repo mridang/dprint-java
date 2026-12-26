@@ -6,8 +6,10 @@ import java.util.regex.Pattern;
 /**
  * Chains TeaVM's exported start function into the start section of a module in text format.
  *
- * <p>dprint never calls the {@code _start} export, which sets up TeaVM's heap, so the module must
- * run it on instantiation. Usage: ChainStart input.wat output.wat.
+ * <p>TeaVM's {@code _start} export sets up the heap. dprint refuses a module with that export as a
+ * WASI command, and not every dprint release calls a reactor's {@code _initialize}, so the module
+ * runs the function on instantiation and no longer exports it. Usage: ChainStart input.wat
+ * output.wat.
  */
 public final class ChainStart {
   private ChainStart() {}
@@ -25,6 +27,7 @@ public final class ChainStart {
             + ") (call "
             + start.group(1)
             + "))\n (start $init)";
-    Files.writeString(Path.of(args[1]), wat.replace(existing.group(), init));
+    Files.writeString(
+        Path.of(args[1]), wat.replace(start.group(), "").replace(existing.group(), init));
   }
 }
