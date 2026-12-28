@@ -2,4 +2,14 @@
 	<Match>
 		<Source name="~.*\.scala"/>
 	</Match>
+	<!-- The plugin cannot read files: dprint gives it the text to format, and a path is only a name for
+	     scalafmt. Shim.toPath and TPath.toFile wrap a path, and nothing opens a file with it. -->
+	<Match>
+		<Bug pattern="PATH_TRAVERSAL_IN"/>
+		<Class name="dev.mridang.dprint.Shim"/>
+	</Match>
+	<Match>
+		<Bug pattern="PATH_TRAVERSAL_IN"/>
+		<Class name="org.teavm.classlib.java.nio.file.TPath"/>
+	</Match>
 </FindBugsFilter>

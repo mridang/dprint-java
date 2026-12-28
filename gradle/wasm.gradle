@@ -99,7 +99,7 @@ tasks.register('teavmWasm', Exec) {
     }
     executable = teavmExecutable
     argumentProviders.add({
-        ['-cp', ([teavmPatchClasses.get().asFile] + configurations.teavm.files + application.files).collect { it.path }.join(':'),
+        ['-cp', ([teavmPatchClasses.get().asFile] + application.files + configurations.teavm.files).collect { it.path }.join(':'),
          'org.teavm.cli.TeaVMRunner', '-t', 'wasm', '-m', '-O', '2', '--strict',
          '--min-heap', '768', '--max-heap', '1536',
          '-d', out.path, '-f', 'plugin.wasm', 'dev.mridang.dprint.Plugin']
@@ -153,17 +153,18 @@ tasks.register('assembleWasm', Exec) {
     commandLine binaryen('wasm-as'), '-all', input.path, '-o', output.path
 }
 
-// The released file is optimised after assembly: -Oz with zero-filled memory and memory packing.
-// merge-similar-functions is skipped: its output types a function reference as non-null where the
-// module expects a nullable one, which Chicory's compiler, used by the tests, rejects. The module is
-// valid WebAssembly, and skipping the pass costs about 4.5 % of the size.
+// The released file is optimised after assembly, with zero-filled memory and memory packing. The
+// application classes come ahead of TeaVM on its class path above, so that a stand-in in
+// src/main/java/org/teavm replaces the class of the same name in TeaVM's class library.
+// GC features are off, so that the optimiser adds no typed function references, which Chicory, used
+// by the tests, rejects.
 tasks.register('wasm', Exec) {
     dependsOn 'extractBinaryen'
     dependsOn 'assembleWasm'
     def input = layout.buildDirectory.file('teavm/assembled.wasm').get().asFile
     inputs.file(input)
     outputs.file(wasmFile)
-    commandLine binaryen('wasm-opt'), '-Oz', '--skip-pass=merge-similar-functions', '--zero-filled-memory', '--memory-packing', '-all', input.path, '-o', wasmFile.path
+    commandLine binaryen('wasm-opt'), '-Oz', '--zero-filled-memory', '--memory-packing', '-all', '--disable-gc', input.path, '-o', wasmFile.path
 }
 
 tasks.named('assemble') {
