@@ -86,6 +86,14 @@ class PluginTest {
   }
 
   @Test
+  void formatsNonSealedTypes() {
+    assertEquals(1, format("non-sealed   class B extends A {}\n"));
+    assertEquals("non-sealed class B extends A {}\n", formatted());
+    assertEquals(1, format("static non-sealed public class F extends G {}\n"));
+    assertEquals("public static non-sealed class F extends G {}\n", formatted());
+  }
+
+  @Test
   void reportsSyntaxErrors() {
     assertEquals(2, format("class Broken {\n  void f( {\n}\n"));
     long length = instance.export("get_error_text").apply()[0];

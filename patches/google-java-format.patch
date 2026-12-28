@@ -450,3 +450,42 @@ index 0e2215f..4e7dd9e 100644
  
    private static final Parser PARSER =
        Parser.builder()
+--- a/core/src/main/java/com/google/googlejavaformat/java/ModifierOrderer.java
++++ b/core/src/main/java/com/google/googlejavaformat/java/ModifierOrderer.java
+@@ -19,7 +19,6 @@
+ import static com.google.common.base.Preconditions.checkState;
+ import static com.google.common.collect.Iterables.getLast;
+ 
+-import com.google.common.base.Enums;
+ import com.google.common.collect.ImmutableList;
+ import com.google.common.collect.Ordering;
+ import com.google.common.collect.Range;
+@@ -186,7 +185,18 @@
+     if (modifier == null) {
+       return null;
+     }
+-    return Enums.getIfPresent(Modifier.class, "NON_" + modifier.name()).orNull();
++    return modifierNamed("NON_" + modifier.name());
++  }
++
++  // Guava's Enums.getIfPresent reads the constants through reflection and weak references, which
++  // WebAssembly does not have.
++  private static @Nullable Modifier modifierNamed(String name) {
++    for (Modifier modifier : Modifier.values()) {
++      if (modifier.name().equals(name)) {
++        return modifier;
++      }
++    }
++    return null;
+   }
+ 
+   /// Returns the given token as a [Modifier], or `null` if it is not a modifier.
+@@ -212,7 +222,7 @@
+       default ->
+           switch (token.getTok().getText()) {
+             case "sealed" -> Modifier.SEALED;
+-            case "value" -> Enums.getIfPresent(Modifier.class, "VALUE").orNull();
++            case "value" -> modifierNamed("VALUE");
+             default -> null;
+           };
+     };
